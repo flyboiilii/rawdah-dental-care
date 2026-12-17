@@ -666,3 +666,16 @@ html[lang="ar"] .price-group dd::after { content: " ريال"; }
 .sum__pill-v { font-family: var(--serif); font-size: 1.35rem; color: var(--ink); }
 html[lang="ar"] .sum__n::after { content: " ريال"; }
 html[lang="ar"] .sum__pill-k { text-transform: none; letter-spacing: 0; }
+
+/* before and after: generated illustrative pairs */
+.ba-grid{display:grid;gap:22px;margin-top:28px}
+@media(min-width:820px){.ba-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ba-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;align-items:start}
+.ba-cell img{width:100%;height:auto;border-radius:10px;display:block}
+.ba-label{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b7280}
+html[dir="rtl"] .ba-label{letter-spacing:0}
+.ba-caption{margin-top:22px;font-size:14px;color:#5b6470;max-width:70ch}
+@media(max-width:767px){
+  .btn, .btn--wa{min-height:44px; display:inline-flex; align-items:center; justify-content:center}
+  .lang{min-height:44px; display:inline-flex; align-items:center; padding-inline:10px}
+}
