@@ -652,3 +652,17 @@ html[lang="ar"] .price-group dd::after { content: " ريال"; }
 @media (max-width: 560px) {
   .wordmark__sub { display: none; }
 }
+
+/* ---------- costed: the clinic's own figures added up ---------- */
+.section--cost { background: var(--paper-2); }
+.sum { margin: clamp(1.4rem, 3vw, 2rem) 0 0; max-width: 38rem; }
+.sum__row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.sum__label { font-size: 1rem; color: var(--ink-2); }
+.sum__n { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--blue); }
+.sum__n::after { content: " SAR"; font-size: 0.7rem; letter-spacing: 0.08em; color: var(--muted); font-weight: 500; }
+.sum__scenarios { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.4rem 0 0; }
+.sum__pill { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.85rem 1.1rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--paper); }
+.sum__pill-k { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.sum__pill-v { font-family: var(--serif); font-size: 1.35rem; color: var(--ink); }
+html[lang="ar"] .sum__n::after { content: " ريال"; }
+html[lang="ar"] .sum__pill-k { text-transform: none; letter-spacing: 0; }
