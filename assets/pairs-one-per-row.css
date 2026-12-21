@@ -1,0 +1,16 @@
+/* Hady's before-and-after: one pair per row, as wide as the page allows. */
+.case-gallery, .ba { display: block !important; max-width: none !important; }
+.case-pair, .ba__pair {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 10px !important;
+  margin: 0 0 clamp(18px, 3vw, 30px) !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+.case-pair img, .case-cell img, .ba__pair img, .ba-pair img {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+.case-pair figcaption, .case-cell figcaption, .ba__pair figcaption { margin-top: 6px; }
