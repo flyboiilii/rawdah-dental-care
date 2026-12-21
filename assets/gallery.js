@@ -1,12 +1,21 @@
-/* Before/after gallery — ported from the shared component contract (Rawdah Dental Care)
+/* Before/after gallery — ported from the shared component contract (Dr. Bassem Abukanon)
    (components/site/Gallery.tsx): same markup, same CSS classes, same
    illustration note, eager images, nothing rendered when the list is empty.
 
-   The before/after section on the page is built from the generated pairs in ba/
-   (pair-01 to pair-06), not from this list, and this list stays empty. */
+   Pairs are added here exactly as they are added to site.json's "gallery" array
+   in the shared Next tree: paths relative to the repo root, no base path.
 
-/* Empty on purpose: this list once named the removed case photographs of a real patient, which must never be published again. Do not repopulate it. */
-window.GALLERY = [];
+   The twelve approved files live in ba/. Case 3 and case 4 keep their v2 suffix
+   because the CDN caches by path and overwriting would leave the old bytes live. */
+
+window.GALLERY = [
+  { before: "ba/case-01-before.webp", after: "ba/case-01-after.webp" },
+  { before: "ba/case-02-before.webp", after: "ba/case-02-after.webp" },
+  { before: "ba/case-03v2-before.webp", after: "ba/case-03v2-after.webp" },
+  { before: "ba/case-04v2-before.webp", after: "ba/case-04v2-after.webp" },
+  { before: "ba/case-05-before.webp", after: "ba/case-05-after.webp" },
+  { before: "ba/case-06-before.webp", after: "ba/case-06-after.webp" }
+];
 
 (function () {
   var NOTE = {
