@@ -685,8 +685,3 @@ html[dir="rtl"] .ba-label{letter-spacing:0}
   .ba-grid{grid-template-columns:1fr; max-width:920px}
   .ba-pair{max-width:920px}
 }
-
-/* 3D poster section: one static 3D illustration, its own section. */
-.poster3d { margin: 2rem 0 0; }
-.poster3d img { display: block; width: 100%; height: auto; border-radius: var(--r, 12px); background: var(--paper-2, #f3f1ec); }
-.poster3d figcaption { margin-top: 0.7rem; font-size: 0.78rem; line-height: 1.6; color: var(--muted, #6b7280); }
